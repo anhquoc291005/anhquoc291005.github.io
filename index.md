@@ -51,7 +51,7 @@ January 2026 – Present
   VNU Vietnam Japan University · Ha Noi
   {: .affiliation }
 
-  Classification of two coffee types based on differences in EEG signals.
+  Classification of Arabica and Robusta coffee based on differences in EEG signals; see the projects below.
 {: .experience-list }
 
 ## Research {#research}
