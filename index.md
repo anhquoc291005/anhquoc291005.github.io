@@ -67,7 +67,7 @@ Publications coming soon.
   Semester 1 · Hanoi University of Science and Technology
 {: .experience-list }
 
-## Technical skills {#ky-nang}
+## Skills {#ky-nang}
 
 Embodied robotics
 : SO101 manipulator
