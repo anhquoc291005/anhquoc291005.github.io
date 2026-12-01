@@ -30,24 +30,17 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
 
 ## Education {#hoc-van}
 
-<div class="education-details" markdown="1">
-
 2023 – Present
-{: .education-period }
+: **B.Eng. in Mechatronics Engineering**
 
-### B.Eng. in Mechatronics Engineering
+  Hanoi University of Science and Technology · Hanoi, Vietnam
 
-Hanoi University of Science and Technology · Hanoi, Vietnam
-{: .education-institution }
+  **GPA:** 3.2/4.0
 
-**GPA:** 3.2/4.0
+  **Core Knowledge:** Machine Learning, CNN, Signal Processing, Imitation Learning and electroencephalography (EEG).
 
-**Core Knowledge:** Machine Learning, CNN, Signal Processing, Imitation Learning and electroencephalography (EEG).
-
-English: Preparing for IELTS Academic, with a target of 6.0–6.5 by March 2027.
-{: .education-english }
-
-</div>
+  **English:** Preparing for IELTS Academic, with a target of 6.0–6.5 by March 2027.
+{: .experience-list }
 
 ## Experience {#kinh-nghiem}
 
