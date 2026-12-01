@@ -61,8 +61,11 @@ Publications coming soon.
 
 ## Awards {#awards}
 
-Awards coming soon.
-{: .pending }
+2024–2025
+: **Very Good · Academic Achievement Scholarship**
+
+  Semester 1 · Hanoi University of Science and Technology
+{: .experience-list }
 
 ## Skills {#ky-nang}
 
