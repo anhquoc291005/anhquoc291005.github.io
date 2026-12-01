@@ -38,6 +38,8 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
   **GPA** 3.2/4.0
 
   **Core knowledge** Machine Learning, CNN, Signal Processing, Imitation Learning and electroencephalography (EEG).
+
+  **English:** Preparing for IELTS Academic, with a target of 6.0–6.5 by March 2027.
 {: .experience-list }
 
 ## Experience {#kinh-nghiem}
