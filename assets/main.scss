@@ -135,6 +135,21 @@ h2[id] { scroll-margin-top: 1rem; }
 .page-content h3 { margin-top: 1.25rem; font-size: 1.15rem; line-height: 1.35; }
 .pending { color: var(--muted); }
 
+.education-details h3 { margin: .5rem 0 .45rem; }
+.education-details p { margin-bottom: 1.1rem; }
+.education-details .education-period {
+  margin-bottom: .5rem;
+  color: var(--muted);
+  font-size: .875rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.education-details .education-institution {
+  margin-bottom: 1.5rem;
+  color: var(--muted);
+}
+.education-details .education-english { margin-bottom: 0; color: var(--muted); }
+
 .experience-list {
   display: grid;
   grid-template-columns: minmax(9rem, .28fr) minmax(0, 1fr);
