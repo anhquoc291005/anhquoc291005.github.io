@@ -34,6 +34,7 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
 : **B.Eng. in Mechatronics Engineering**
 
   Hanoi University of Science and Technology · Hanoi, Vietnam
+  {: .affiliation }
 
   **GPA:** 3.2/4.0
 
