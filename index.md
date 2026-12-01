@@ -9,7 +9,7 @@ layout: default
 [About](#gioi-thieu) [Education](#hoc-van) [Experience](#kinh-nghiem) [Projects](#du-an) [Publications](#cong-bo) [Skills](#ky-nang) [Contact](#lien-he) [CV]({{ cv_link }})
 {: .profile-nav }
 
-![GitHub profile photo of Anh Quoc](https://github.com/anhquoc291005.png?size=320)
+![Portrait of Anh Quoc](./images/portrait.jpg)
 {: .profile-avatar }
 
 **Personal portfolio**
