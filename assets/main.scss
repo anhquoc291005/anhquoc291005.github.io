@@ -149,7 +149,8 @@ h2[id] { scroll-margin-top: 1rem; }
 }
 
 .experience-list dd { grid-column: 2; margin: 0; }
-.experience-list dd strong:first-child { display: block; }
+.experience-list dd > strong:first-child,
+.experience-list dd > p:first-child > strong:first-child { display: block; }
 .experience-list dd p:last-child { margin-bottom: 0; }
 
 .project-media {
