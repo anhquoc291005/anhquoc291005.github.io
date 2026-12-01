@@ -44,9 +44,8 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
 
 ## Experience {#kinh-nghiem}
 
-Employment period
-: **Role and organization**
-  Experience details coming soon.
+January 2026 – Present
+: **Research collaborator**
 {: .experience-list }
 
 ## Research {#research}
