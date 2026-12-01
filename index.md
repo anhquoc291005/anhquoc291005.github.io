@@ -30,9 +30,14 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
 
 ## Education {#hoc-van}
 
-Study period
-: **Institution and degree**
-  Education details coming soon.
+2023 – Present
+: **B.Eng. in Mechatronics Engineering**
+
+  Hanoi University of Science and Technology · Hanoi, Vietnam
+
+  **GPA** 3.2/4.0
+
+  **Core knowledge** Machine Learning, CNN, Signal Processing, Imitation Learning and electroencephalography (EEG).
 {: .experience-list }
 
 ## Experience {#kinh-nghiem}
