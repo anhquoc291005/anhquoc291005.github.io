@@ -11,7 +11,7 @@ Website GitHub Pages tại [anhquoc291005.github.io](https://anhquoc291005.githu
 
 ## Thêm kinh nghiệm và dự án
 
-Trong mục **Kinh nghiệm và học vấn**, đặt thời gian trên dòng đầu, rồi thêm vị trí, đơn vị và mô tả. Giữ dòng `{: .experience-list }` ngay sau mục cuối của danh sách.
+Trong mục **Kinh nghiệm** hoặc **Học vấn**, đặt thời gian trên dòng đầu, rồi thêm vị trí, đơn vị và mô tả. Giữ dòng `{: .experience-list }` ngay sau mục cuối của từng danh sách.
 
 ```markdown
 MM/YYYY – Hiện tại

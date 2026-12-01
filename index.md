@@ -6,19 +6,19 @@ layout: default
 {% assign cv_link = '#cv' %}
 {% if cv_pdf %}{% assign cv_link = cv_pdf.path | relative_url %}{% endif %}
 
-[Giới thiệu](#gioi-thieu) [Kinh nghiệm](#kinh-nghiem) [Dự án](#du-an) [Kỹ năng](#ky-nang) [Liên hệ](#lien-he) [CV]({{ cv_link }})
+[Giới thiệu](#gioi-thieu) [Học vấn](#hoc-van) [Kinh nghiệm](#kinh-nghiem) [Dự án](#du-an) [Công bố](#cong-bo) [Kỹ năng](#ky-nang) [Liên hệ](#lien-he) [CV]({{ cv_link }})
 {: .profile-nav }
 
 ![Ảnh đại diện trên GitHub](https://github.com/anhquoc291005.png?size=320)
 {: .profile-avatar }
 
-**Hồ sơ cá nhân**
+**Portfolio cá nhân**
 {: .profile-label }
 
 # Anh Quoc
 {: .profile-name }
 
-CV trực tuyến · Kinh nghiệm, học vấn và dự án
+Kinh nghiệm, học vấn và dự án kỹ thuật
 {: .profile-role }
 
 [Xem GitHub](https://github.com/anhquoc291005) [{% if cv_pdf %}Xem CV PDF{% else %}Thông tin CV{% endif %}]({{ cv_link }})
@@ -29,20 +29,28 @@ CV trực tuyến · Kinh nghiệm, học vấn và dự án
 Hồ sơ đang được cập nhật.
 {: .pending }
 
-## Kinh nghiệm và học vấn {#kinh-nghiem}
-
-Thời gian làm việc
-: **Kinh nghiệm**
-  Thông tin về vị trí, tổ chức và đóng góp đang được cập nhật.
+## Học vấn {#hoc-van}
 
 Thời gian học
-: **Học vấn**
-  Thông tin về trường và chuyên ngành đang được cập nhật.
+: **Trường và chuyên ngành**
+  Thông tin học vấn đang được cập nhật.
+{: .experience-list }
+
+## Kinh nghiệm {#kinh-nghiem}
+
+Thời gian làm việc
+: **Vị trí và đơn vị**
+  Thông tin về vị trí, tổ chức và đóng góp đang được cập nhật.
 {: .experience-list }
 
 ## Dự án {#du-an}
 
 Dự án sẽ được bổ sung.
+{: .pending }
+
+## Công bố và giải thưởng {#cong-bo}
+
+Thông tin sẽ được bổ sung.
 {: .pending }
 
 ## Kỹ năng {#ky-nang}
