@@ -6,7 +6,7 @@ layout: default
 {% assign cv_link = '#cv' %}
 {% if cv_pdf %}{% assign cv_link = cv_pdf.path | relative_url %}{% endif %}
 
-[About](#gioi-thieu) [Education](#hoc-van) [Research & Experience](#kinh-nghiem) [Publications](#cong-bo) [Awards](#awards) [Skills](#ky-nang) [Contact](#lien-he) [CV]({{ cv_link }})
+[About](#gioi-thieu) [Education](#hoc-van) [Research](#research) [Experience](#kinh-nghiem) [Publications](#cong-bo) [Awards](#awards) [Skills](#ky-nang) [Contact](#lien-he) [CV]({{ cv_link }})
 {: .profile-nav }
 
 ![Portrait of Anh Quoc](./images/portrait.jpg)
@@ -42,7 +42,12 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
   **English:** Preparing for IELTS Academic, with a target of 6.0–6.5 by March 2027.
 {: .experience-list }
 
-## Research & Experience {#kinh-nghiem}
+## Research {#research}
+
+Research details coming soon.
+{: .pending }
+
+## Experience {#kinh-nghiem}
 
 Employment period
 : **Role and organization**
