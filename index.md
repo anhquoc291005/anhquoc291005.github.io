@@ -26,8 +26,7 @@ Experience, education and engineering projects
 
 ## About {#gioi-thieu}
 
-Profile details coming soon.
-{: .pending }
+My research focuses on robot learning and electroencephalography (EEG) signal analysis and processing. In robot learning, particularly imitation learning, I explore how robots can learn to understand their physical environment and perform manipulation tasks through human guidance. In EEG research, I focus on extracting features associated with human anticipation and observation, with the goal of using EEG as a channel for human intervention in robotic tasks.
 
 ## Education {#hoc-van}
 
