@@ -134,6 +134,7 @@ h2[id] { scroll-margin-top: 1rem; }
 .page-content > .wrapper > :is(h2:first-of-type, h2:first-of-type + *) { margin-top: 3.65rem; }
 .page-content h3 { margin-top: 1.25rem; font-size: 1.15rem; line-height: 1.35; }
 .pending { color: var(--muted); }
+.affiliation { color: var(--muted); }
 
 .experience-list {
   display: grid;

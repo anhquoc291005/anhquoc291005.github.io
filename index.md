@@ -45,7 +45,10 @@ My research focuses on robot learning and electroencephalography (EEG) signal an
 ## Experience {#kinh-nghiem}
 
 January 2026 – Present
-: **Research collaborator**
+: **Research Collaborator**
+
+  VNU Vietnam Japan University · Ha Noi
+  {: .affiliation }
 {: .experience-list }
 
 ## Research {#research}
