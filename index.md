@@ -69,8 +69,15 @@ Publications coming soon.
 
 ## Skills {#ky-nang}
 
-Skills coming soon.
-{: .pending }
+Embodied robotics
+: SO101 manipulator
+
+Software
+: Python · PyTorch · MNE · MuJoCo
+
+Hardware
+: Real-time control
+{: .skills-list }
 
 ## Contact {#lien-he}
 

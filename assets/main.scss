@@ -169,6 +169,23 @@ h2[id] { scroll-margin-top: 1rem; }
 
 .site-footer { display: none; }
 
+.skills-list {
+  display: grid;
+  grid-template-columns: minmax(9rem, .35fr) minmax(0, 1fr);
+  column-gap: 1.25rem;
+}
+
+.skills-list dt, .skills-list dd {
+  margin: 0;
+  padding-block: .8rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.skills-list dt { font-weight: 650; }
+.skills-list dd { color: var(--muted); }
+.skills-list dt:first-child, .skills-list dd:nth-child(2) { padding-top: 0; }
+.skills-list dt:nth-last-child(2), .skills-list dd:last-child { border-bottom: 0; padding-bottom: 0; }
+
 @media (max-width: 60rem) {
   .page-content { padding-top: 1rem; }
   .profile-nav {
@@ -196,6 +213,10 @@ h2[id] { scroll-margin-top: 1rem; }
   .experience-list { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
   .experience-list dd { grid-column: 1; }
   .experience-list dt:not(:first-child) { margin-top: .75rem; }
+  .skills-list { grid-template-columns: minmax(0, 1fr); }
+  .skills-list dt { padding-bottom: .25rem; border-bottom: 0; }
+  .skills-list dd, .skills-list dd:nth-child(2) { padding-top: 0; }
+  .skills-list dt:nth-last-child(2) { padding-bottom: .25rem; }
 }
 
 @media print {
