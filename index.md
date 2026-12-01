@@ -6,67 +6,67 @@ layout: default
 {% assign cv_link = '#cv' %}
 {% if cv_pdf %}{% assign cv_link = cv_pdf.path | relative_url %}{% endif %}
 
-[Giới thiệu](#gioi-thieu) [Học vấn](#hoc-van) [Kinh nghiệm](#kinh-nghiem) [Dự án](#du-an) [Công bố](#cong-bo) [Kỹ năng](#ky-nang) [Liên hệ](#lien-he) [CV]({{ cv_link }})
+[About](#gioi-thieu) [Education](#hoc-van) [Experience](#kinh-nghiem) [Projects](#du-an) [Publications](#cong-bo) [Skills](#ky-nang) [Contact](#lien-he) [CV]({{ cv_link }})
 {: .profile-nav }
 
-![Ảnh đại diện trên GitHub](https://github.com/anhquoc291005.png?size=320)
+![GitHub profile photo of Anh Quoc](https://github.com/anhquoc291005.png?size=320)
 {: .profile-avatar }
 
-**Portfolio cá nhân**
+**Personal portfolio**
 {: .profile-label }
 
 # Anh Quoc
 {: .profile-name }
 
-Kinh nghiệm, học vấn và dự án kỹ thuật
+Experience, education and engineering projects
 {: .profile-role }
 
-[Xem GitHub](https://github.com/anhquoc291005) [{% if cv_pdf %}Xem CV PDF{% else %}Thông tin CV{% endif %}]({{ cv_link }})
+[View GitHub](https://github.com/anhquoc291005) [{% if cv_pdf %}View CV PDF{% else %}CV details{% endif %}]({{ cv_link }})
 {: .profile-links }
 
-## Giới thiệu {#gioi-thieu}
+## About {#gioi-thieu}
 
-Hồ sơ đang được cập nhật.
+Profile details coming soon.
 {: .pending }
 
-## Học vấn {#hoc-van}
+## Education {#hoc-van}
 
-Thời gian học
-: **Trường và chuyên ngành**
-  Thông tin học vấn đang được cập nhật.
+Study period
+: **Institution and degree**
+  Education details coming soon.
 {: .experience-list }
 
-## Kinh nghiệm {#kinh-nghiem}
+## Experience {#kinh-nghiem}
 
-Thời gian làm việc
-: **Vị trí và đơn vị**
-  Thông tin về vị trí, tổ chức và đóng góp đang được cập nhật.
+Employment period
+: **Role and organization**
+  Experience details coming soon.
 {: .experience-list }
 
-## Dự án {#du-an}
+## Projects {#du-an}
 
-Dự án sẽ được bổ sung.
+Projects coming soon.
 {: .pending }
 
-## Công bố và giải thưởng {#cong-bo}
+## Publications & Awards {#cong-bo}
 
-Thông tin sẽ được bổ sung.
+Details coming soon.
 {: .pending }
 
-## Kỹ năng {#ky-nang}
+## Skills {#ky-nang}
 
-Thông tin kỹ năng sẽ được bổ sung.
+Skills coming soon.
 {: .pending }
 
-## Liên hệ {#lien-he}
+## Contact {#lien-he}
 
 [GitHub · @anhquoc291005](https://github.com/anhquoc291005)
 
 ## CV {#cv}
 
 {% if cv_pdf %}
-[Xem CV bản PDF]({{ cv_link }})
+[View CV PDF]({{ cv_link }})
 {% else %}
-Bản CV PDF sẽ được bổ sung.
+CV PDF coming soon.
 {: .pending }
 {% endif %}
